@@ -1,0 +1,182 @@
+/* About Hero */
+.about-hero {
+  position: relative;
+  height: 90vh;
+  background: url('images/lands/2.png') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.about-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 44, 82, 0.65); /* dark overlay */
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 20px;
+  animation: fadeIn 1.2s ease;
+}
+
+.about-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.about-hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.about-hero-content .btn {
+  background: #00d9ff;
+  color: #0a2c52;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.about-hero-content .btn:hover {
+  background: #fff;
+  color: #0a2c52;
+}
+
+/* MVV */
+.mvv {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+
+.mvv h2 {
+  color: #0a2c52;
+  margin-bottom: 50px;
+  font-size: 2.2rem;
+}
+
+.mvv-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.mvv-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 40px 30px;
+  flex: 1 1 280px;
+  max-width: 320px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mvv-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.mvv-card i {
+  font-size: 2.5rem;
+  color: #00d9ff;
+  margin-bottom: 15px;
+}
+
+.mvv-card h3 {
+  color: #0a2c52;
+  margin-bottom: 15px;
+}
+
+.mvv-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.mvv-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mvv-card ul li {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.mvv-card ul li i {
+  color: #00d9ff;
+  margin-right: 10px;
+  font-size: 1.5rem;
+}
+
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Intro */
+.about-intro {
+  max-width: 900px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.about-intro h2 {
+  color: #0a2c52;
+  margin-bottom: 15px;
+}
+
+
+
+/* Why Choose Us */
+.why-choose-us {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.why-choose-us h2 {
+  color: #0a2c52;
+  margin-bottom: 40px;
+}
+
+.why-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.why-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  flex: 1 1 250px;
+  max-width: 300px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.why-card i {
+  font-size: 2rem;
+  color: #00d9ff;
+  margin-bottom: 15px;
+}
+
+.why-card h4 {
+  color: #0a2c52;
+  margin-bottom: 10px;
+}

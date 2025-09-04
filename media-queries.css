@@ -1,0 +1,119 @@
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 155px;
+    left: 0;
+    width: 100%;
+    background: #0a2c52;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.4s ease-in-out;
+    z-index: 2000;
+  }
+
+  .nav-links.active {
+    max-height: 400px;
+  }
+
+  .nav-links a {
+    font-size: 18px;
+    width: 100%;
+    text-align: center;
+  padding: 12px 15px;
+/* margin-bottom: 10px; */
+  }
+
+  .contact-btn {
+display: inline-block;
+max-width: 190px;
+margin-bottom: 20px;
+border-radius: 20px;
+
+}
+
+ .modal-body {
+    padding: 12px 12px 18px;
+  }
+  .media-grid {
+        grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+  }
+
+
+
+
+
+
+
+
+.about-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-hero-right {
+    padding: 40px 20px;
+    background: #0a2c52; /* keep clean on mobile */
+    align-items: center;
+  }
+
+  .about-hero-right h1 {
+    font-size: 2.2rem;
+  }
+
+  .about-hero-right p {
+    font-size: 1rem;
+    max-width: 100%;
+  }
+
+  .about-hero-right .btn {
+    align-self: center;
+  }
+
+  .about-hero-left img {
+    height: 300px;
+  }
+
+
+   .about-hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .about-hero-content p {
+    font-size: 1.1rem;
+  }
+
+
+
+  .contact-container {
+    padding: 40px 20px;
+  }
+
+  .contact-options {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-btn {
+    font-size: 1.2rem;
+    padding: 18px;
+  }
+
+  .contact-btn i {
+    font-size: 1.6rem;
+  }
+
+
+}
+
+
+
+
+
+

@@ -1,0 +1,126 @@
+/* Contact Page */
+.contact-page {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #183659 40%, #2d7fd2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card-style container */
+.contact-container {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 50px 30px;
+  max-width: 950px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+  backdrop-filter: blur(10px); /* glass effect */
+  animation: fadeSlideUp 1.2s ease forwards;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Header */
+.contact-header {
+  text-align: center;
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeSlideUp 1.2s ease-out forwards;
+  animation-delay: 0.3s; /* comes in slightly later */
+}
+
+.contact-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.contact-header p {
+  font-size: 1.1rem;
+  color: #dcdcdc;
+  line-height: 1.6;
+}
+
+/* Reuse same animation */
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Contact Buttons Grid */
+.contact-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.contact-btn2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 24px;
+  border-radius: 14px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease infinite;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+.contact-btn2 i {
+  font-size: 1.4rem;
+}
+
+.contact-btn2:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.35);
+}
+
+/* Gradient animations */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Gradients per platform */
+.whatsapp {
+  background: linear-gradient(45deg, #25d366, #128c7e, #34b7f1);
+}
+
+.instagram {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+}
+
+.facebook {
+  background: linear-gradient(45deg, #1877f2, #4e69a2, #1d3c78);
+}
+
+.twitter {
+  background: linear-gradient(45deg, #1da1f2, #0d8ddb, #005f99);
+}
+
+.call {
+  background: linear-gradient(45deg, #34a853, #0f9d58, #00c853);
+}
+
+.email {
+  background: linear-gradient(45deg, #ff512f, #dd2476, #b31217);
+}

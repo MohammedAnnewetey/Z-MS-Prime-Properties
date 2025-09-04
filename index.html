@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME |Z&MS Prime Properties</title>
+  
+  <link rel="stylesheet" href="hompeage.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="media-queries.css">
+  <link rel="stylesheet" href="footer.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+
+ <nav class="navbar">
+  <!-- Left: Logo -->
+  <div class="nav-left">
+    <img src="images/banner-image-1.png" alt="Z&MS Prime Properties Logo">
+  </div>
+
+  <!-- Hamburger -->
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Center: Links -->
+  <div class="nav-links">
+    <a href="index.html">HOME</a>
+    <a href="land-for-sale.html">LANDS FOR SALE</a>
+    <a href="houses-for-sale-rent.html">HOUSES FOR SALE/RENT</a>
+    <a href="aboutus.html">ABOUT US</a>
+    <a href="contact-us.html" class="contact-btn">CONTACT US</a>
+  </div>
+</nav>
+
+
+  </header>
+
+ <!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Crafting Dreams into Reality</h1>
+    <p>Find your perfect land or home today with Z&M's Prime Properties.</p>
+    <a href="land-for-sale.html" class="btn">Explore Properties</a>
+  </div>
+</section>
+
+
+<div style="margin: -50px;">
+
+</div>
+
+  <!-- Footer -->
+<footer>
+
+  <div class="footer-content">
+    <div class="footer-links">
+      <!-- WhatsApp -->
+      <a href="https://wa.me/233XXXXXXXXX" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/yourusername" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <!-- Phone -->
+      <a href="tel:+233XXXXXXXXX" aria-label="Call Us">
+        <i class="fas fa-phone"></i>
+      </a>
+    </div>
+
+    <p>&copy; 2025 Z&MS Prime Properties. All Rights Reserved.</p>
+
+
+  </div>
+</footer>
+
+
+
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () =>  {
+    hamburger.classList.toggle('active');
+    navLinks.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

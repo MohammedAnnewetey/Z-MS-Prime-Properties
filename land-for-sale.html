@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LANDS FOR SALE | Z&MS Prime Properties</title>
+
+  <!-- Your existing styles -->
+  <link rel="stylesheet" href="land-for-sale.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="media-queries.css">
+  <link rel="stylesheet" href="footer.css">
+  <!-- New modal styles -->
+  <link rel="stylesheet" href="modal.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    
+
+ <nav class="navbar">
+  <!-- Left: Logo -->
+  <div class="nav-left">
+    <img src="images/banner-image-1.png" alt="Z&MS Prime Properties Logo">
+  </div>
+
+  <!-- Hamburger -->
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Center: Links -->
+  <div class="nav-links">
+    <a href="index.html">HOME</a>
+    <a href="land-for-sale.html">LANDS FOR SALE</a>
+    <a href="houses-for-sale-rent.html">HOUSES FOR SALE/RENT</a>
+    <a href="aboutus.html">ABOUT US</a>
+    <a href="contact-us.html" class="contact-btn">CONTACT US</a>
+  </div>
+</nav>
+
+
+  </header>
+
+ <!-- LANDS FOR SALE BODY -->
+<main class="lands-page">
+  <section class="lands-header">
+    <h2>Available Lands for Sale</h2>
+    <p>Explore our curated selection of prime lands ready for investment and development.</p>
+  </section>
+  
+    <section class="lands-grid">
+      <!-- Land Card 1 -->
+      <div class="land-card">
+        <img src="images/lands/1.jpg" alt="Land in Accra">
+        <div class="land-info">
+          <h3>2-Acre Plot in Accra</h3>
+          <p class="location">Accra, Ghana</p>
+          <button class="btn view-details" data-target="modal1">View Details</button>
+        </div>
+      </div>
+
+      <!-- Land Card 2 -->
+      <div class="land-card">
+        <img src="images/lands/1.jpg" alt="Land in Kumasi">
+        <div class="land-info">
+          <h3>Residential Plot</h3>
+          <p class="location">Kumasi, Ghana</p>
+          <button class="btn view-details" data-target="modal2">View Details</button>
+        </div>
+      </div>
+
+      <!-- Land Card 3 -->
+      <div class="land-card">
+        <img src="images/lands/1.jpg" alt="Land in Cape Coast">
+        <div class="land-info">
+          <h3>Beachfront Land</h3>
+          <p class="location">Cape Coast, Ghana</p>
+          <button class="btn view-details" data-target="modal3">View Details</button>
+        </div>
+      </div>
+    </section>
+
+    <br>
+
+    <section class="lands-grid">
+      <!-- Land Card 4 -->
+      <div class="land-card">
+        <img src="images/lands/1.jpg" alt="Land in Accra">
+        <div class="land-info">
+          <h3>4-Acre Plot in Accra</h3>
+          <p class="location">Accra, Ghana</p>
+          <button class="btn view-details" data-target="modal4">View Details</button>
+        </div>
+      </div>
+
+      <!-- Land Card 5 -->
+      <div class="land-card">
+        <img src="images/lands/1.jpg" alt="Land in Kumasi">
+        <div class="land-info">
+          <h3>Commercial Plot</h3>
+          <p class="location">Kumasi, Ghana</p>
+          <button class="btn view-details" data-target="modal5">View Details</button>
+        </div>
+      </div>
+
+      <!-- Land Card 6 -->
+      <div class="land-card">
+        <img src="images/lands/1.jpg" alt="Land in Cape Coast">
+        <div class="land-info">
+          <h3>Aburi Mountain Top</h3>
+          <p class="location">Cape Coast, Ghana</p>
+          <button class="btn view-details" data-target="modal6">View Details</button>
+        </div>
+      </div>
+      </section>
+  
+  </main>
+
+  <!-- MODALS (5 images + 2 videos each; replace file paths with yours) -->
+  <!-- Modal 1 -->
+  <div id="modal1" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="2-Acre Plot in Accra">
+        <div class="modal-header">
+          <h3>2-Acre Plot in Accra — Accra, Ghana</h3>
+          <button class="close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="media-grid">
+            <!-- 5 Photos -->
+            <div class="media-item"><img src="images/lands/1.jpg" alt="Accra land photo 1"></div>
+            <div class="media-item"><img src="images/lands/1.jpg" alt="Accra land photo 2"></div>
+            <div class="media-item"><img src="images/lands/1.jpg" alt="Accra land photo 3"></div>
+            <div class="media-item"><img src="images/lands/1.jpg" alt="Accra land photo 4"></div>
+            <div class="media-item"><img src="images/lands/1.jpg" alt="Accra land photo 5"></div>
+            <!-- 2 Videos -->
+            <div class="media-item">
+              <video controls playsinline>
+                <source src="videos/1.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="media-item">
+              <video controls playsinline>
+                <source src="videos/1.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+          <div class="land-details">
+            <p><strong>More Information:</strong>2 acres suitable for residential or mixed-use development. Foundation already built.</p>
+          </div>
+
+          <a href="https://wa.me/233XXXXXXXXX?text=Hello%2C%20I%27m%20interested%20in%20the%202-acre%20plot%20in%20Accra." target="_blank" class="btn buy-btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div id="modal2" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="Residential Plot - Kumasi">
+        <div class="modal-header">
+          <h3>Residential Plot — Kumasi, Ghana</h3>
+          <button class="close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="media-grid">
+            <div class="media-item"><img src="images/lands/kumasi/1.jpg" alt="Kumasi photo 1"></div>
+            <div class="media-item"><img src="images/lands/kumasi/2.jpg" alt="Kumasi photo 2"></div>
+            <div class="media-item"><img src="images/lands/kumasi/3.jpg" alt="Kumasi photo 3"></div>
+            <div class="media-item"><img src="images/lands/kumasi/4.jpg" alt="Kumasi photo 4"></div>
+            <div class="media-item"><img src="images/lands/kumasi/5.jpg" alt="Kumasi photo 5"></div>
+            <div class="media-item"><video controls playsinline><source src="videos/kumasi/1.mp4" type="video/mp4"></video></div>
+            <div class="media-item"><video controls playsinline><source src="videos/kumasi/2.mp4" type="video/mp4"></video></div>
+          </div>
+
+          <div class="land-details">
+            <p><strong>More Information:</strong> Serviced residential plot in a growing neighborhood; close to schools and market.</p>
+          </div>
+
+          <a href="https://wa.me/233XXXXXXXXX?text=Hello%2C%20I%27m%20interested%20in%20the%20Residential%20Plot%20in%20Kumasi." target="_blank" class="btn buy-btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div id="modal3" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="Beachfront Land - Cape Coast">
+        <div class="modal-header">
+          <h3>Beachfront Land — Cape Coast, Ghana</h3>
+          <button class="close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="media-grid">
+            <div class="media-item"><img src="images/lands/capecoast/1.jpg" alt="Cape Coast photo 1"></div>
+            <div class="media-item"><img src="images/lands/capecoast/2.jpg" alt="Cape Coast photo 2"></div>
+            <div class="media-item"><img src="images/lands/capecoast/3.jpg" alt="Cape Coast photo 3"></div>
+            <div class="media-item"><img src="images/lands/capecoast/4.jpg" alt="Cape Coast photo 4"></div>
+            <div class="media-item"><img src="images/lands/capecoast/5.jpg" alt="Cape Coast photo 5"></div>
+            <div class="media-item"><video controls playsinline><source src="videos/capecoast/1.mp4" type="video/mp4"></video></div>
+            <div class="media-item"><video controls playsinline><source src="videos/capecoast/2.mp4" type="video/mp4"></video></div>
+          </div>
+
+          <div class="land-details">
+            <p><strong>More Information:</strong> Direct beach access; ideal for resort or vacation homes. Clear view corridor and steady breeze.</p>
+          </div>
+
+          <a href="https://wa.me/233XXXXXXXXX?text=Hello%2C%20I%27m%20interested%20in%20the%20Beachfront%20Land%20in%20Cape%20Coast." target="_blank" class="btn buy-btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4 -->
+  <div id="modal4" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="4-Acre Plot - Accra">
+        <div class="modal-header">
+          <h3>4-Acre Plot — Accra, Ghana</h3>
+          <button class="close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="media-grid">
+            <div class="media-item"><img src="images/lands/accra4/1.jpg" alt="Accra 4-acre photo 1"></div>
+            <div class="media-item"><img src="images/lands/accra4/2.jpg" alt="Accra 4-acre photo 2"></div>
+            <div class="media-item"><img src="images/lands/accra4/3.jpg" alt="Accra 4-acre photo 3"></div>
+            <div class="media-item"><img src="images/lands/accra4/4.jpg" alt="Accra 4-acre photo 4"></div>
+            <div class="media-item"><img src="images/lands/accra4/5.jpg" alt="Accra 4-acre photo 5"></div>
+            <div class="media-item"><video controls playsinline><source src="videos/accra4/1.mp4" type="video/mp4"></video></div>
+            <div class="media-item"><video controls playsinline><source src="videos/accra4/2.mp4" type="video/mp4"></video></div>
+          </div>
+
+          <div class="land-details">
+            <p><strong>More Information:</strong> Prime land with excellent road frontage. Perfect for commercial estate or mixed development.</p>
+          </div>
+
+          <a href="https://wa.me/233XXXXXXXXX?text=Hello%2C%20I%27m%20interested%20in%20the%204-acre%20plot%20in%20Accra." target="_blank" class="btn buy-btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5 -->
+  <div id="modal5" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="Commercial Plot - Kumasi">
+        <div class="modal-header">
+          <h3>Commercial Plot — Kumasi, Ghana</h3>
+          <button class="close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="media-grid">
+            <div class="media-item"><img src="images/lands/kumasicom/1.jpg" alt="Kumasi commercial photo 1"></div>
+            <div class="media-item"><img src="images/lands/kumasicom/2.jpg" alt="Kumasi commercial photo 2"></div>
+            <div class="media-item"><img src="images/lands/kumasicom/3.jpg" alt="Kumasi commercial photo 3"></div>
+            <div class="media-item"><img src="images/lands/kumasicom/4.jpg" alt="Kumasi commercial photo 4"></div>
+            <div class="media-item"><img src="images/lands/kumasicom/5.jpg" alt="Kumasi commercial photo 5"></div>
+            <div class="media-item"><video controls playsinline><source src="videos/kumasicom/1.mp4" type="video/mp4"></video></div>
+            <div class="media-item"><video controls playsinline><source src="videos/kumasicom/2.mp4" type="video/mp4"></video></div>
+          </div>
+
+          <div class="land-details">
+            <p><strong>More Information:</strong> Zoned commercial; high traffic corridor; utilities nearby. Great for retail/office complex.</p>
+          </div>
+
+          <a href="https://wa.me/233XXXXXXXXX?text=Hello%2C%20I%27m%20interested%20in%20the%20Commercial%20Plot%20in%20Kumasi." target="_blank" class="btn buy-btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6 -->
+  <div id="modal6" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="Aburi Mountain Top">
+        <div class="modal-header">
+          <h3>Aburi Mountain Top — Cape Coast, Ghana</h3>
+          <button class="close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="media-grid">
+            <div class="media-item"><img src="images/lands/aburi/1.jpg" alt="Aburi photo 1"></div>
+            <div class="media-item"><img src="images/lands/aburi/2.jpg" alt="Aburi photo 2"></div>
+            <div class="media-item"><img src="images/lands/aburi/3.jpg" alt="Aburi photo 3"></div>
+            <div class="media-item"><img src="images/lands/aburi/4.jpg" alt="Aburi photo 4"></div>
+            <div class="media-item"><img src="images/lands/aburi/5.jpg" alt="Aburi photo 5"></div>
+            <div class="media-item"><video controls playsinline><source src="videos/aburi/1.mp4" type="video/mp4"></video></div>
+            <div class="media-item"><video controls playsinline><source src="videos/aburi/2.mp4" type="video/mp4"></video></div>
+          </div>
+
+          <div class="land-details">
+            <p><strong>More Information:</strong> Elevated vantage point; panoramic views; cool climate. Ideal for private villas or eco-lodge.</p>
+          </div>
+
+          <a href="https://wa.me/233XXXXXXXXX?text=Hello%2C%20I%27m%20interested%20in%20the%20Aburi%20Mountain%20Top%20plot." target="_blank" class="btn buy-btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="https://wa.me/233XXXXXXXXX" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/yourusername" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="tel:+233XXXXXXXXX" aria-label="Call Us"><i class="fas fa-phone"></i></a>
+      </div>
+      <p>&copy; 2025 Z&MS Prime Properties. All Rights Reserved.</p>
+    </div>
+
+
+   <div id="imageViewer" class="image-viewer">
+  <span class="close" onclick="closeImageViewer()">&times;</span>
+  <img id="viewerImage" src="" alt="Fullscreen View">
+</div>
+
+  </footer>
+
+  <script>
+    // Open modal
+    document.querySelectorAll(".view-details").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const modalId = btn.getAttribute("data-target");
+        const modal = document.getElementById(modalId);
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+      });
+    });
+
+    // Close helpers
+    function closeModal(m) {
+      m.classList.remove("open");
+      m.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+      // Pause any playing videos when closing
+      m.querySelectorAll("video").forEach(v => { if (!v.paused) v.pause(); });
+    }
+
+    // Close button
+    document.querySelectorAll(".modal .close").forEach(btn => {
+      btn.addEventListener("click", () => closeModal(btn.closest(".modal")));
+    });
+
+    // Click outside content to close
+    document.querySelectorAll(".modal").forEach(m => {
+      m.addEventListener("click", (e) => {
+        if (e.target.classList.contains("modal")) {
+          closeModal(m);
+        }
+      });
+    });
+
+    // ESC to close
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        document.querySelectorAll(".modal.open").forEach(m => closeModal(m));
+      }
+    });
+
+    // (Optional) remove old unused tab function if you want:
+    // function openTab() {}
+
+
+
+// Open image fullscreen
+function openImageViewer(src) {
+  document.getElementById("viewerImage").src = src;
+  document.getElementById("imageViewer").style.display = "flex";
+}
+
+// Close image fullscreen
+function closeImageViewer() {
+  document.getElementById("imageViewer").style.display = "none";
+}
+
+// Add click event to all images inside modals
+document.querySelectorAll(".media-item img").forEach(img => {
+  img.addEventListener("click", () => openImageViewer(img.src));
+});
+
+
+
+
+
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () =>  {
+    hamburger.classList.toggle('active');
+    navLinks.classList.toggle('active');
+  });
+
+  </script>
+
+
+
+</body>
+</html>
